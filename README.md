@@ -1,7 +1,7 @@
 
 # Krikbuzz Live
 
-A full-stack live cricket match centre built for the India AI Open Round 2 challenge.
+A full-stack live cricket match centre built for the Acciojob Full Stack Developer – Build Round 2.
 
 ## Stack
 - Frontend: React + Vite
@@ -70,3 +70,26 @@ npm test
 
 ## AI usage log
 AI assistance was used to scaffold and review implementation. The developer must personally review, test, understand, and be able to explain every shipped line before submission.
+
+## Feature Status
+
+| Feature | Status |
+|---|---|
+| User signup and login | Working |
+| Live scoreboard | Working |
+| Ball-by-ball updates | Working |
+| Live ball simulator | Implemented |
+| Predictions | Working |
+| Leaderboard | Working |
+| Fan chat | Working |
+| Ask the Match | Working |
+| AI commentary and Q&A | Implemented with fallback support |
+| Chat moderation | Implemented |
+
+## Testing
+
+Core application flows were manually tested on the deployed frontend. Backend health endpoint was verified successfully.
+
+## AI Usage Log
+
+AI tools were used for development assistance, debugging, and code review. The implementation was reviewed and tested by the developer.
