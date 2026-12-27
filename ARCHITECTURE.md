@@ -2,23 +2,24 @@
 # Architecture
 
 ```text
+
 React mobile-first client
-  | REST (Bearer JWT)                 | Socket.IO
-  v                                   v
-Express API --------------------> Native WebSocket hub
-  |                                   ^
-  |                                   |
-  v                                   |
-SQLite (users, matches, balls,        |
- predictions, chat)                  |
-  ^                                   |
-  |                                   |
-Ball simulator -> persist ball -> emit `ball`
+  | REST (Bearer JWT)
+  | Native WebSocket (/ws?matchId=demo&since=seq)
+  v
+Express API + WebSocket hub
+  |
+  v
+SQLite (users, matches, balls, predictions, chat)
+  ^
+  |
+Ball simulator -> persist ball -> emit ball event
        |
-       +--> async AI commentary update
+       +--> async AI commentary
 
 Ask the match -> SQL-derived match facts -> constrained answer
 Chat -> rate limit -> moderation -> persist -> broadcast
+
 ```
 
 ## Data model
